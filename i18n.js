@@ -310,8 +310,8 @@
     "Leave your name and email once and every tool opens instantly on this browser. Free, no payment.": "只需留下一次姓名和邮箱，在这个浏览器上每个工具都能立即打开。完全免费。",
     "8 FREE TOOLS": "8 个免费工具",
     "FIND YOUR TOOL →": "找到你的工具 →",
-    "Welcome back, {name}. Your pass is active, so every tool opens instantly.": "欢迎回来，{name}。你的通行证已生效，每个工具都能直接打开。",
-    "✓ PASS ACTIVE": "✓ 通行证已生效",
+    "Welcome back, {name}. You are subscribed to new-tool emails. Every tool opens straight away.": "欢迎回来，{name}。你已订阅新工具邮件。每个工具都能直接打开。",
+    "✓ SUBSCRIBED": "✓ 已订阅",
     "TOOL FINDER": "工具查找",
     "STEP 1": "第 1 步",
     "What's your problem today?": "你今天遇到什么问题？",
@@ -516,6 +516,7 @@
     "ASK LAOYU →": "问老鱼 →",
     "OUR STORY": "品牌故事",
     "Our Story": "品牌故事",
+    "Privacy choices": "隐私选项",
     "Our Story | LAOYU": "品牌故事 | LAOYU 老鱼",
     "Page not found | LAOYU": "页面不存在 | LAOYU 老鱼",
     "ERROR 404": "错误 404",
@@ -605,6 +606,11 @@
     "The assistants are not live yet. What works today: the prompt playground here, the AI tools, and the site helper for guided answers.": "这些助手尚未上线。目前可用的有：这里的提示词练习场、AI 工具，以及提供引导式回答的网站助手。",
     "Ask the site helper": "问问网站助手",
     "Real-world impact": "真实应用",
+    "See it in action": "实际演示",
+    "Step-by-step walkthroughs with sample data.": "使用示例数据的分步演示。",
+    "Guided": "指引式",
+    "Three assistants for manufacturing, quality and management questions.": "解答制造、质量和管理问题的三个助手。",
+    "Answers come from LAOYU's built-in shop-floor guidance, not a live AI.": "回答来自老鱼内置的一线现场指引，不是实时 AI。",
     "Worked examples using sample data. Real case studies will be added here.": "以下是使用示例数据的演示，真实案例会陆续补充到这里。",
     "Our story": "品牌故事",
     "My years in manufacturing taught me that improvement doesn't always need more resources. Sometimes it just needs a smarter way to work.": "多年的制造业经历让我明白，改善并不总是需要更多资源，有时只需要更聪明的工作方式。",
@@ -757,8 +763,48 @@
     "Manufacturing, quality and management questions": "制造、质量与管理问题",
     "Illustration · sample data": "示意图 · 示例数据",
     "SCROLL ↓": "向下滚动 ↓",
-    "Skip the intro ↓": "跳过动画 ↓",
-    "Try it now": "马上试试"
+    "Skip to free tools ↓": "直接看免费工具 ↓",
+    "Guided assistants, a prompt checker and step-by-step demos.": "指引式助手、提示词检查和分步演示。",
+    "Everything in this section runs on LAOYU's built-in shop-floor rules and sample data. It is not a live AI, and nothing you type is sent anywhere.": "本区内容全部基于老鱼内置的现场规则和示例数据运行，不是实时 AI，你输入的内容也不会被发送到任何地方。",
+    "Try it now": "马上试试",
+
+    /* LAOYUTALKS 4.0 — shared header and footer */
+    "Case Studies": "实战案例",
+    /* LAOYUTALKS 12/10 — ecosystem navigation */
+    "Solutions": "行业方案",
+    "Community": "社区",
+    "Explore LAOYU": "探索老鱼生态",
+    "Industry Solutions": "行业解决方案",
+    "Other LAOYU pillars": "老鱼的其他板块",
+    "Solution areas": "解决方案领域",
+    "PLATFORM": "平台",
+    "COMPANY": "公司",
+    "About LAOYU": "关于老鱼",
+    "Contact form": "联系表单",
+    "Practical AI × Manufacturing × Workplace Productivity": "实用 AI × 制造 × 职场效率",
+    "Skip to content": "跳到正文",
+    /* 4.0 page titles */
+    "Case Studies | LAOYUTALKS": "实战案例 | LAOYUTALKS",
+    "ASK LAOYU AI Lab | LAOYUTALKS": "问老鱼 AI 实验室 | LAOYUTALKS",
+    "Learning Centre | LAOYUTALKS": "学习中心 | LAOYUTALKS",
+    "About LAOYU | LAOYUTALKS": "关于老鱼 | LAOYUTALKS",
+    "About LAOYUTALKS | Practical AI for Manufacturing & Work": "关于 LAOYUTALKS | 面向制造与工作的实用 AI",
+    /* 4.0 AI Lab */
+    "Four specialist assistants for manufacturing, quality, management and data questions. Pick one, ask a question and get a structured answer you can act on.": "四位专业助手，解答制造、质量、管理和数据问题。选择一位助手提问，就能得到可直接行动的结构化回答。",
+    /* 4.0 Automation Lab */
+    "Practical automation for manufacturing and office teams, built with tools most teams already have: Google Sheets, Forms, Apps Script, AppSheet, Make.com and AI.": "面向制造与办公团队的实用自动化，使用大多数团队已有的工具：Google 表格、表单、Apps Script、AppSheet、Make.com 和 AI。",
+    "Decision": "判断",
+    "Below 90%? Flag it": "低于 90%？标出来",
+    "Annual manual hours = number of tasks × minutes per task ÷ 60 × periods per year (240 working days, 48 weeks or 12 months).": "每年手工工时 = 任务数量 × 每个任务分钟数 ÷ 60 × 每年周期数（240 个工作日、48 周或 12 个月）。",
+    "Estimated hours saved = annual manual hours × estimated automation time savings.": "预计节省工时 = 每年手工工时 × 预计自动化节省的时间比例。",
+    "Guides and short videos, including your first automation step by step.": "指南和短视频，包括分步完成你的第一个自动化。",
+    "Open the learning centre →": "打开学习中心 →",
+    "Ask manufacturing, quality, management and data questions.": "提问制造、质量、管理和数据方面的问题。",
+    /* 4.0 Resources Hub */
+    "RESOURCES HUB": "资源中心",
+    "Every tool is free and opens straight away.": "所有工具免费，直接打开。",
+    "No sign-up, no install. Your numbers stay in your browser. If you want to hear about new tools, there is an optional email sign-up at the end of each tool.": "无需注册，无需安装。你的数据只保存在你的浏览器中。如果想收到新工具通知，每个工具末尾都有可选的邮件订阅。",
+    "FIND TOOLS": "查找工具"
   };
 
   /* Headings/lines built from several pieces: matched on the whole
@@ -820,9 +866,15 @@
     "This Privacy Policy may be updated from time to time. The updated version will be published on this website.":
       "本隐私政策可能会不时更新。更新后的版本将发布在本网站上。",
     "9. Free Resource Sign-ups": "9. 免费资源注册",
-    "When you unlock a free resource on this website (for example a checklist or prompt pack), we collect the name, email address and optional job role you enter, plus whether you want to hear about new resources. These details are stored in a private Google Sheet owned by LAOYU and are used only to send LAOYU resources and updates. We do not sell them. Answers you type inside a resource are saved only in your own browser and are never sent to us. To be removed, email laoyutalks@gmail.com.":
-      "当你在本网站解锁免费资源（例如清单或提示词包）时，我们会收集你填写的姓名、邮箱地址和选填的职位，以及你是否希望收到新资源通知。这些信息保存在老鱼所有的私人 Google 表格中，仅用于发送老鱼的资源与更新。我们不会出售这些信息。你在资源中输入的内容只保存在你自己的浏览器中，绝不会发送给我们。如需删除你的信息，请发邮件至 <a href=\"mailto:laoyutalks@gmail.com\">laoyutalks@gmail.com</a>。",
+    "Every tool on this website opens without a sign-up. If you choose to subscribe to emails about new free tools (the optional form at the end of each tool page), or ask for a Training Matrix Excel download, we collect the name, email address and optional job role you enter. These details are stored in a private Google Sheet owned by LAOYU and are used only to send LAOYU resources and updates. We do not sell them. Answers you type inside a resource are saved only in your own browser and are never sent to us. To be removed, email laoyutalks@gmail.com.":
+      "本网站的所有工具都无需注册即可打开。如果你选择订阅新免费工具的邮件（每个工具页面末尾的可选表单），或申请下载培训矩阵 Excel，我们会收集你填写的姓名、邮箱地址和选填的职位。这些信息保存在老鱼所有的私人 Google 表格中，仅用于发送老鱼的资源与更新。我们不会出售这些信息。你在资源中输入的内容只保存在你自己的浏览器中，绝不会发送给我们。如需删除你的信息，请发邮件至 <a href=\"mailto:laoyutalks@gmail.com\">laoyutalks@gmail.com</a>。",
     "10. Contact": "10. 联系方式",
+    "11. Contact": "11. 联系方式",
+    "10. Analytics and Saved Tools": "10. 访问统计与收藏的工具",
+    "Visitor analytics is off unless the site owner switches it on, and even then nothing is counted until you press Allow on the privacy banner. If allowed, LAOYU counts page visits, which tools are opened or saved, the words typed into the site search and tool finder (to learn which problems people look for), how many AI Lab questions are asked (never the question itself) and sign-ups. Counting uses GoatCounter, a cookie-free service; no names, email addresses or tool inputs are sent. Change your choice at any time with Privacy choices in the footer.":
+      "访问统计默认关闭，只有网站所有者开启后才会运行；即使开启，在你点击隐私提示上的“允许”之前也不会统计任何内容。允许后，老鱼会统计页面访问、打开或收藏了哪些工具、在站内搜索和工具查找中输入的词（用来了解大家在找什么问题）、AI 实验室的提问次数（从不记录问题本身）以及注册次数。统计使用不使用 Cookie 的 GoatCounter 服务，不会发送姓名、邮箱或你在工具中输入的内容。你可以随时通过页脚的“隐私选项”更改选择。",
+    "Saved tools and recently opened tools are kept only in your own browser and are never sent to us. Clear them with Clear my tools on the home or Resources page.":
+      "收藏的工具和最近打开的工具只保存在你自己的浏览器中，从不发送给我们。可在首页或资源页点击“清除我的工具”删除。",
     "For privacy questions or requests, please contact the service owner through the contact information provided on this website.":
       "如有隐私相关的问题或请求，请通过本网站提供的联系方式联系服务所有者。",
     "Welcome to LAOYUTALKS Content Brain. By using this website or connected services, you agree to these Terms of Service.":
@@ -871,6 +923,24 @@
 
   var REVERSE = {};
   Object.keys(TEXT).forEach(function (en) { REVERSE[TEXT[en]] = en; });
+
+  /* 4.2: every tab title ends in " | LAOYUTALKS" (中文: " | 老鱼 LAOYUTALKS").
+     Page names come from the older "Name | LAOYU" entries, so no new keys are needed. */
+  var T_EN = " | LAOYUTALKS", T_ZH = " | 老鱼 LAOYUTALKS", TB = {}, TBR = {};
+  Object.keys(TEXT).forEach(function (en) {
+    var m = /^(.+) \| LAOYU(?:TALKS)?$/.exec(en);
+    if (m) { var zh = String(TEXT[en]).replace(/ \| (?:LAOYU 老鱼|LAOYU|LAOYUTALKS|老鱼 LAOYUTALKS)$/, ""); TB[m[1]] = zh; TBR[zh] = m[1]; }
+  });
+  function tabTitle(t, lang) {
+    var base = null;
+    if (t.slice(-T_ZH.length) === T_ZH) base = t.slice(0, -T_ZH.length);
+    else if (t.slice(-T_EN.length) === T_EN) base = t.slice(0, -T_EN.length);
+    if (base === null) return null;
+    var en = TB[base] !== undefined ? base : TBR[base] !== undefined ? TBR[base] : (TEXT[base] ? base : REVERSE[base]);
+    if (!en) return null;
+    var zh = TB[en] !== undefined ? TB[en] : TEXT[en];
+    return lang === "zh" ? zh + T_ZH : en + T_EN;
+  }
 
   function browserLang() {
     var nav = (navigator.language || "").toLowerCase();
@@ -1149,6 +1219,7 @@
     var title = norm(document.title).split(" · ")[0];
     var enTitle = TEXT[title] ? title : REVERSE[title];
     if (enTitle) document.title = lang === "zh" ? TEXT[enTitle] : enTitle; // tab title: one language, even in EN+中
+    else { var tt = tabTitle(title, lang); if (tt) document.title = tt; }
     applyBlocks(document.body);
     applyText(document.documentElement);
     var order = ["en", "zh", "bi"];

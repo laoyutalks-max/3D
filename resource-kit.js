@@ -40,9 +40,11 @@
   function pathHTML() {
     var p = D.paths.filter(function (p) { return p.steps.some(function (s) { return s[0] === R.id; }); })[0];
     if (!p) return "";
-    var i = p.steps.map(function (s) { return s[0]; }).indexOf(R.id), next = p.steps[i + 1];
-    return box("", T("Solution path: ", "解决路径：") + esc(L(p.t)) + " · " + T("step " + (i + 1) + " of " + p.steps.length, "第 " + (i + 1) + " 步，共 " + p.steps.length + " 步"),
-      "<ol>" + p.steps.map(function (s, j) { var r = byId(s[0]); return j === i ? '<li class="cur"><span>' + (j + 1) + ". " + esc(L(r.title)) + "</span></li>" : '<li><a href="' + r.url + '">' + (j + 1) + ". " + esc(L(r.title)) + "</a></li>"; }).join("") + "</ol>" +
+    /* 6.0: paths may include workflows, which tool pages do not load; show only steps this page knows */
+    var steps = p.steps.filter(function (s) { return byId(s[0]); });
+    var i = steps.map(function (s) { return s[0]; }).indexOf(R.id), next = steps[i + 1];
+    return box("", T("Solution path: ", "解决路径：") + esc(L(p.t)) + " · " + T("step " + (i + 1) + " of " + steps.length, "第 " + (i + 1) + " 步，共 " + steps.length + " 步"),
+      "<ol>" + steps.map(function (s, j) { var r = byId(s[0]); return j === i ? '<li class="cur"><span>' + (j + 1) + ". " + esc(L(r.title)) + "</span></li>" : '<li><a href="' + r.url + '">' + (j + 1) + ". " + esc(L(r.title)) + "</a></li>"; }).join("") + "</ol>" +
       (next ? '<a class="btn orange" href="' + byId(next[0]).url + '">' + T("NEXT STEP: ", "下一步：") + esc(L(byId(next[0]).title)) + " →</a>" : '<a class="btn outline" href="resources.html#paths">' + T("SEE ALL PATHS →", "查看全部路径 →") + "</a>"), "kitPath");
   }
   function bottomHTML(startNum) {
@@ -208,7 +210,7 @@
         '<p class="gpProb">' + b(R.problem) + "</p>" +
         '<h3 class="gpH">' + b(["What you get", "你将获得"]) + "</h3>" +
         '<ul class="gpList">' + R.kit.inc.map(function (i) { return "<li>" + b(i) + "</li>"; }).join("") + "</ul>" +
-        '<p class="gpMeta">' + b(["Free · Time needed: " + R.setup[0] + " · One sign-up opens all 16 tools", "免费 · 所需时间：" + R.setup[1] + " · 注册一次，16 个工具全部开放"]) + "</p>" +
+        '<p class="gpMeta">' + b(["Free · Time needed: " + R.setup[0] + " · Sign-up optional", "免费 · 所需时间：" + R.setup[1] + " · 注册可选"]) + "</p>" +
       "</aside>";
     gate.parentNode.insertBefore(row, gate);
     row.appendChild(gate);
